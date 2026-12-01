@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="90" fill="#2d5016" stroke="#4a7c23" stroke-width="4"/>
+  <text x="100" y="80" text-anchor="middle" fill="#fff" font-size="16" font-family="Arial" font-weight="bold">100%</text>
+  <text x="100" y="105" text-anchor="middle" fill="#fff" font-size="14" font-family="Arial" font-weight="bold">ORGANIC</text>
+  <text x="100" y="125" text-anchor="middle" fill="#90EE90" font-size="12" font-family="Arial">ECO FRIENDLY</text>
+  <path d="M100 140 Q80 155 60 145 Q80 160 100 150 Q120 160 140 145 Q120 155 100 140Z" fill="#4a7c23"/>
+  <path d="M100 145 Q90 160 85 175" stroke="#4a7c23" stroke-width="2" fill="none"/>
+</svg>

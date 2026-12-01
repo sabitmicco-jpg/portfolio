@@ -1,0 +1,146 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.contact-card h2 {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+input,
+textarea {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  padding: 0.9rem 1rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12), 0 0 20px rgba(212, 175, 55, 0.18);
+}
+
+button[type="submit"] {
+  margin-top: 0.75rem;
+}
+
+.form-status {
+  margin-top: 1rem;
+  color: var(--accent);
+}
+
+.form-success {
+  color: #22c55e;
+}
+
+.form-error {
+  color: #ef4444;
+}
+
+.info-list p,
+.social-buttons a {
+  color: var(--muted);
+}
+
+.social-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.social-buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 110px;
+  padding: 0.9rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* New social links styling (black & gold premium) */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  background: rgba(18,18,18,0.6);
+  color: #eae6dd;
+  min-width: 140px;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 220ms ease, background 180ms ease;
+}
+
+.social-btn i {
+  color: #d4af37;
+  font-size: 1.05rem;
+}
+
+.social-btn span {
+  font-weight: 600;
+  color: #e6e1d7;
+}
+
+.social-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(212,175,55,0.18), 0 0 18px rgba(212,175,55,0.08) inset;
+  background: rgba(30,30,30,0.8);
+}
+
+@media (max-width: 720px) {
+  .social-btn {
+    min-width: 120px;
+    padding: 0.6rem 0.9rem;
+  }
+}
+
+.map-frame {
+  min-height: 260px;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+iframe {
+  width: 100%;
+  min-height: 260px;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

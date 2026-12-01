@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="20" fill="#fff5e6"/>
+  <rect x="60" y="50" width="30" height="80" rx="5" fill="#c0392b"/>
+  <rect x="85" y="60" width="30" height="70" rx="5" fill="#e67e22"/>
+  <rect x="110" y="55" width="30" height="75" rx="5" fill="#f39c12"/>
+  <rect x="65" y="40" width="20" height="15" rx="3" fill="#8B4513"/>
+  <rect x="90" y="50" width="20" height="15" rx="3" fill="#8B4513"/>
+  <rect x="115" y="45" width="20" height="15" rx="3" fill="#8B4513"/>
+  <text x="100" y="160" text-anchor="middle" fill="#c0392b" font-size="16" font-family="Arial" font-weight="bold">Spices</text>
+</svg>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills &amp; Expertise | Zeus Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/skills-overview.css" />
+</head>
+
+<body>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container topbar-grid">
+      <a href="index.html" class="brand">ZEUS<span>PORTFOLIO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="skills.html" class="nav-link active">Skills</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="certificates.html" class="nav-link">Certificates</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="action-group">
+        <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-header sk-hero fade-up">
+      <div class="container sk-hero-grid">
+        <div>
+          <span class="eyebrow sk-eyebrow">My Expertise</span>
+          <h1>Skills &amp; Expertise</h1>
+          <p>An overview of my core competencies, grouped into key areas of technical, creative, and professional
+            expertise.</p>
+        </div>
+
+        <div class="sk-map" aria-label="Skill areas">
+          <svg class="sk-map-lines" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M190 52 H228 L256 78" />
+            <path d="M190 148 H228 L256 122" />
+            <path d="M410 52 H372 L344 78" />
+            <path d="M410 148 H372 L344 122" />
+            <path d="M120 72 V128" opacity="0.5" />
+            <path d="M480 72 V128" opacity="0.5" />
+          </svg>
+          <button type="button" class="sk-node sk-node-tl" data-hero-area="technical"><i class="fa-solid fa-code" aria-hidden="true"></i> Technical</button>
+          <button type="button" class="sk-node sk-node-bl" data-hero-area="tools"><i class="fa-solid fa-laptop" aria-hidden="true"></i> Tools</button>
+          <div class="sk-core" aria-hidden="true">
+            <span class="sk-core-ring"></span>
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <button type="button" class="sk-node sk-node-tr" data-hero-area="design"><i class="fa-solid fa-palette" aria-hidden="true"></i> Creative</button>
+          <button type="button" class="sk-node sk-node-br" data-hero-area="soft"><i class="fa-solid fa-users" aria-hidden="true"></i> Soft Skills</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sk-overview-section fade-up delay-1">
+      <div class="container">
+        <div class="sk-overview">
+          <div class="sk-overview-head">
+            <span class="sk-overview-icon" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></span>
+            <h2>High-Level Skill Overview</h2>
+            <span class="sk-overview-rule" aria-hidden="true"></span>
+            <span class="sk-badge" id="skAreaCount">4 Core Areas</span>
+          </div>
+          <div class="sk-areas" id="skAreas">
+            <noscript><p>Enable JavaScript to explore the skill categories.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Category / skill modal -->
+  <div class="sk-modal" id="skModal" role="dialog" aria-modal="true" aria-labelledby="skModalTitle" hidden>
+    <div class="sk-modal-panel">
+      <button type="button" class="sk-close" id="skClose" aria-label="Close skills"><i class="fa-solid fa-xmark"></i></button>
+      <div class="sk-modal-body" id="skBody">
+        <header class="sk-modal-head" id="skModalHead">
+          <span class="sk-modal-icon" aria-hidden="true"><i id="skModalIcon"></i></span>
+          <div>
+            <h2 id="skModalTitle"></h2>
+            <p id="skModalDesc"></p>
+            <span class="sk-badge" id="skModalCount"></span>
+          </div>
+        </header>
+        <div id="skListView"></div>
+        <div id="skDetailView" class="sk-detail" aria-live="polite" hidden></div>
+      </div>
+    </div>
+  </div>
+
+    <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&copy; 2026 Zeus. All rights reserved.</span>
+      <div class="social-links"><a href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a><a href="https://github.com/sabitmicco-jpg" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a><a href="mailto:sabit.micco@gmail.com"><i class="fa-solid fa-envelope"></i></a></div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="js/utils.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/skills.js"></script>
+</body>
+
+</html>

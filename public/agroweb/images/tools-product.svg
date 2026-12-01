@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="16" fill="#e8f5e9"/>
+  <rect x="92" y="30" width="16" height="110" rx="3" fill="#8B4513"/>
+  <path d="M60 30 Q92 5 124 30 L115 50 Q92 30 69 50 Z" fill="#808080" stroke="#606060" stroke-width="1"/>
+  <rect x="30" y="80" width="12" height="80" rx="3" fill="#8B4513"/>
+  <path d="M22 80 L42 80 L38 55 L26 55 Z" fill="#808080"/>
+  <rect x="155" y="85" width="12" height="75" rx="3" fill="#8B4513"/>
+  <path d="M148 85 L172 85 L172 60 L148 60 Z" fill="#808080"/>
+  <text x="100" y="185" text-anchor="middle" fill="#2d5016" font-size="14" font-family="Arial" font-weight="bold">Farming Tools</text>
+</svg>

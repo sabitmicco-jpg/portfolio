@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Curriculum Vitae section + viewer (about.html)
+   ========================================================================== */
+
+.cv-section {
+  --cv-bg: #050505;
+  --cv-card: #101010;
+  --cv-gold: #b8860b;
+  --cv-gold-soft: #d4af37;
+  --cv-gold-dark: #8f7200;
+  --cv-text: #f5f5f5;
+  --cv-text-2: #a8a8a8;
+  --cv-border: rgba(184, 134, 11, 0.35);
+}
+
+.cv-card {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 24px;
+  border: 1px solid var(--cv-border);
+  background: linear-gradient(180deg, #121212, var(--cv-card));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* subtle gold wash, bottom-left */
+.cv-card::before {
+  content: '';
+  position: absolute;
+  inset: auto auto -40% -15%;
+  width: 70%;
+  height: 70%;
+  background: radial-gradient(ellipse at 30% 60%, rgba(184, 134, 11, 0.14), transparent 65%);
+  pointer-events: none;
+}
+
+.cv-intro {
+  position: relative;
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+}
+
+.cv-icon {
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--cv-gold-soft);
+}
+
+.cv-intro h2 {
+  color: var(--cv-text);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.cv-rule {
+  width: 64px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--cv-gold);
+}
+
+.cv-intro p {
+  color: var(--cv-text-2);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 42ch;
+  margin: 0;
+}
+
+.cv-actions {
+  display: grid;
+  gap: 0.9rem;
+  width: min(100%, 340px);
+  margin-top: 0.75rem;
+}
+
+.cv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 52px;
+  padding: 0 1.5rem;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.cv-btn-primary {
+  background: linear-gradient(135deg, #a88400, var(--cv-gold));
+  color: #0b0b0b;
+  border: 1px solid transparent;
+}
+
+.cv-btn-primary:hover {
+  background: linear-gradient(135deg, var(--cv-gold), var(--cv-gold-soft));
+  transform: translateY(-2px);
+}
+
+.cv-btn-outline {
+  background: transparent;
+  color: var(--cv-gold-soft);
+  border: 1px solid var(--cv-border);
+}
+
+.cv-btn-outline:hover {
+  border-color: rgba(212, 175, 55, 0.65);
+  background: rgba(184, 134, 11, 0.08);
+  transform: translateY(-2px);
+}
+
+.cv-btn:focus-visible,
+.cv-preview:focus-visible,
+.cv-lightbox-toolbar > *:focus-visible {
+  outline: 2px solid var(--cv-gold-soft);
+  outline-offset: 3px;
+}
+
+/* ── Preview ──────────────────────────────────────────── */
+.cv-preview {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 440px;
+  padding: 10px;
+  border-radius: 16px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: #0b0b0b;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  cursor: zoom-in;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.cv-preview img {
+  display: block;
+  width: 100%;
+  height: auto;          /* keep original 593x739 ratio */
+  aspect-ratio: 593 / 739;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.cv-preview:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.7);
+}
+
+.cv-preview-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translate(-50%, 6px);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--cv-gold-soft);
+  background: rgba(10, 10, 10, 0.88);
+  border: 1px solid var(--cv-border);
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+.cv-preview:hover .cv-preview-hint,
+.cv-preview:focus-visible .cv-preview-hint {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ── Lightbox ─────────────────────────────────────────── */
+.cv-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4.5rem 1rem 1.5rem;
+  background: rgba(3, 3, 3, 0.92);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.cv-lightbox.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cv-lightbox-img {
+  max-width: min(100%, 900px);
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  cursor: grab;
+  transform-origin: center center;
+  transition: transform 0.2s ease;
+  opacity: 1; /* override global img fade-in */
+}
+
+.cv-lightbox:not(.active) .cv-lightbox-img { transform: scale(0.96) !important; }
+
+.cv-lightbox-toolbar {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 1rem);
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  z-index: 1;
+}
+
+.cv-lightbox-toolbar > * {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(184, 134, 11, 0.4);
+  background: rgba(16, 16, 16, 0.92);
+  color: #e8e8e8;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.cv-lightbox-toolbar > *:hover {
+  color: var(--cv-gold-soft, #d4af37);
+  border-color: rgba(212, 175, 55, 0.7);
+}
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 900px) {
+  .cv-card {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .cv-preview { max-width: 420px; }
+}
+
+@media (max-width: 560px) {
+  .cv-actions { width: 100%; }
+  .cv-preview { padding: 6px; }
+  .cv-lightbox { padding: 4.25rem 0.5rem 1rem; }
+  .cv-lightbox-toolbar { left: 0.5rem; right: 0.5rem; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-btn, .cv-preview, .cv-lightbox, .cv-lightbox-img { transition: none; }
+}
+
+/* ── Light theme (existing toggle) ────────────────────── */
+body.light-theme .cv-card {
+  background: #fff;
+  border-color: rgba(143, 114, 0, 0.3);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+}
+body.light-theme .cv-intro h2 { color: #151515; }
+body.light-theme .cv-intro p { color: #5a5650; }
+body.light-theme .cv-icon,
+body.light-theme .cv-btn-outline { color: #8f7200; }
+body.light-theme .cv-preview { background: #f3f1ea; }

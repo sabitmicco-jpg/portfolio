@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="16" fill="#fdf6e3"/>
+  <path d="M100 20 L85 55 L70 45 L80 75 L65 70 L75 100 L60 95 Q100 140 140 95 L125 100 L135 70 L120 75 L130 45 L115 55 Z" fill="#DAA520" stroke="#B8860B" stroke-width="1"/>
+  <ellipse cx="100" cy="110" rx="35" ry="25" fill="#8B6914"/>
+  <ellipse cx="100" cy="110" rx="28" ry="20" fill="#DAA520"/>
+  <text x="100" y="165" text-anchor="middle" fill="#8B6914" font-size="14" font-family="Arial" font-weight="bold">Organic Cereals</text>
+</svg>

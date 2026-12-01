@@ -1,0 +1,304 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Foxtail - Agroweb</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+        body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #e6f4e8, #b7e4c7);
+    }
+
+    .container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px 10px;
+  align-items: flex-start;
+  gap: 0px !important;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.left-section {
+  flex: 1;
+  min-width: 200px;
+  padding: 0;
+  margin-left: 0px !important;
+}
+
+
+.product-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  margin-bottom: 0;
+}
+
+.thumbnail-gallery {
+  margin-top: 20px;
+}
+
+.thumbnail-gallery img {
+  width: 60px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px;
+  gap: 10px;
+  margin-top: -5px;
+}
+
+h1 {
+  font-size: 2em;
+  color: #1b4332;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.8em;
+}
+
+p {
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 24px;
+  color: #2d6a4f;
+  margin: 8px 0;
+}
+
+.price del {
+  color: #999;
+  margin-right: 5px;
+}
+
+.save {
+  color: #d00000;
+  font-weight: bold;
+}
+
+.rating {
+  color: #fac005;
+  font-size: 1.1em;
+  margin: 0px 0;
+}
+
+.quantity-label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.quantity-buttons button {
+  margin: 0;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: nowrap;
+}
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.cart-controls button {
+  background: #1b4332;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cart-controls input {
+  width: 40px;
+  text-align: center;
+  font-size: 16px;
+  border: none;
+  background: transparent;
+}
+
+.btn-green {
+  background-color: #2d6a4f;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-black {
+  background-color: #000;
+  color: white;
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  max-width: 200px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  min-width: 100px;
+}
+
+.feature-icon img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+    .product-img {
+      transition: transform 0.3s ease;
+      transform-origin: center center;
+    }
+
+    .product-img:hover {
+      transform: scale(1.5);
+      cursor: zoom-in;
+    }
+
+    .thumbnail-gallery img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      margin-right: 8px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: transform 0.3s ease;
+    }
+
+    .thumbnail-gallery img:hover {
+      transform: scale(1.5);
+      z-index: 2;
+      position: relative;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background-color: #1B4332;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="history.back()" style="position: fixed; top: 20px; left: 20px; padding: 10px 20px; background-color: #1b4332; color: white; border: none; border-radius: 6px; cursor: pointer; z-index: 100;">
+    ← Back
+  </button>
+  <div class="container">
+    <!-- Left Product Image Section -->
+    <div class="left-section">
+      <img src="images/millets-product.svg" alt="Mapillai Samba" class="product-img" />
+      <div class="thumbnail-gallery">
+        <img src="images/millets-product.svg" alt="Thumb 1" />
+        <img src="images/millets-product.svg" alt="Thumb 2" />
+      </div>
+    </div>
+
+    <!-- Right Product Info Section -->
+    <div class="right-section">
+      <h1>Foxtail Millet</h1>
+      <p class="price">
+        ₱84.01<span class="save"></span>
+      </p>
+      <p class="rating">★★★★★ (10 reviews)</p>
+      <p>• Free delivery for orders above ₱599</p>
+
+      <div class="quantity-label">QUANTITY</div>
+      <div class="quantity-buttons">
+
+        
+      </div>
+
+    <div class="cart-actions">
+  <div class="cart-controls">
+    <button onclick="decreaseQty()">-</button>
+    <input type="text" value="1" id="quantity" readonly />
+    <button onclick="increaseQty()">+</button>
+  </div>
+
+  <button class="btn btn-green">ADD TO CART</button>
+</div>
+
+<button class="btn btn-black">BUY IT NOW</button>
+
+
+      <div class="features">
+        <div class="feature-icon">
+          <img src="images/free-delivery.svg" alt="Free Delivery" />
+          <p>Free Delivery</p>
+        </div>
+        <div class="feature-icon">
+          <img src="images/secured-payment.svg" alt="Secured Payment" />
+          <p>Secure Payment</p>
+        </div>
+        <div class="feature-icon">
+          <img src="images/organic-badge.svg" alt="Organic" />
+          <p>100% Organic</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Agroweb. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function decreaseQty() {
+      let qty = document.getElementById('quantity');
+      let value = parseInt(qty.value);
+      if (value > 1) qty.value = value - 1;
+    }
+
+    function increaseQty() {
+      let qty = document.getElementById('quantity');
+      qty.value = parseInt(qty.value) + 1;
+    }
+  </script>
+</body>
+</html>
+	 

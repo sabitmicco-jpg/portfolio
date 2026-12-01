@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" rx="12" fill="#1a472a"/>
+  <circle cx="200" cy="100" r="50" fill="#2d5016"/>
+  <path d="M200 60 Q170 80 175 110 Q180 140 200 160 Q220 140 225 110 Q230 80 200 60Z" fill="#4a7c23"/>
+  <path d="M200 80 Q185 95 188 115 Q192 135 200 145" stroke="#fff" stroke-width="2" fill="none"/>
+  <circle cx="100" cy="180" r="20" fill="#8B4513"/>
+  <circle cx="100" cy="180" r="14" fill="#D2691E"/>
+  <circle cx="300" cy="180" r="20" fill="#8B4513"/>
+  <circle cx="300" cy="180" r="14" fill="#D2691E"/>
+  <text x="200" y="225" text-anchor="middle" fill="#fff" font-size="16" font-family="Arial" font-weight="bold">Agroweb</text>
+  <text x="200" y="242" text-anchor="middle" fill="#90EE90" font-size="11" font-family="Arial">Agriculture Services</text>
+</svg>

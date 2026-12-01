@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="20" fill="#fdf6e3"/>
+  <path d="M100 30 L90 60 L80 50 L85 80 L75 75 L80 100 L70 95 L80 130 Q100 150 120 130 L130 95 L120 100 L125 75 L115 80 L120 50 L110 60 Z" fill="#DAA520" stroke="#B8860B" stroke-width="1"/>
+  <text x="100" y="170" text-anchor="middle" fill="#8B6914" font-size="16" font-family="Arial" font-weight="bold">Cereals</text>
+</svg>

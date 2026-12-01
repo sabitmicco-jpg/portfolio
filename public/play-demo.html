@@ -1,0 +1,212 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Slither | Launch</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #1a1a2e;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff;
+      padding: 20px;
+    }
+    .container {
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+    }
+    h1 {
+      font-size: 48px;
+      color: #ffaa00;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: #aaa;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: #16213e;
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 20px;
+      border: 2px solid #ff6600;
+      box-shadow: 0 0 30px rgba(255,102,0,0.2);
+    }
+    .card h2 {
+      color: #ff6600;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    .launch-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff6600, #ff8833);
+      color: #fff;
+      text-decoration: none;
+      padding: 18px 50px;
+      border-radius: 50px;
+      font-size: 22px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      transition: all 0.3s;
+      box-shadow: 0 5px 20px rgba(255,102,0,0.4);
+      margin-bottom: 20px;
+    }
+    .launch-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(255,102,0,0.6);
+      background: linear-gradient(135deg, #ff8833, #ffaa55);
+    }
+    .launch-btn:active {
+      transform: translateY(0);
+    }
+    .github-btn {
+      display: inline-block;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 40px;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: all 0.3s;
+      margin: 10px;
+    }
+    .github-btn:hover {
+      background: #444;
+      transform: translateY(-2px);
+    }
+    .steps {
+      text-align: left;
+      margin-top: 20px;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 15px;
+      padding: 12px;
+      background: #0f3460;
+      border-radius: 8px;
+    }
+    .step-num {
+      background: #ff6600;
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-right: 15px;
+      flex-shrink: 0;
+    }
+    .step-text {
+      color: #ddd;
+      line-height: 1.6;
+    }
+    .step-text code {
+      background: #1a1a2e;
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #ffaa00;
+      font-family: monospace;
+    }
+    .web-demo {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+    }
+    .web-demo a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .web-demo a:hover {
+      color: #ff6600;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: #888;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .back-link:hover {
+      color: #ff6600;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+      text-align: left;
+    }
+    .feature {
+      background: #0f3460;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .feature h4 {
+      color: #ffaa00;
+      margin-bottom: 5px;
+    }
+    .feature p {
+      color: #aaa;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>DRAGON SLITHER</h1>
+    <p class="subtitle">A Python/Pygame snake-style game with dragon skins, multiple themes, power-ups, and procedurally generated music.</p>
+
+    <div class="card">
+      <h2>Desktop Game</h2>
+      <p style="color:#ddd; line-height:1.6;">Dragon Slither is a Python/Pygame desktop game. It does not run in the browser, and no public download is available yet.</p>
+    </div>
+
+    <div class="card">
+      <h2>Game Features</h2>
+      <div class="features">
+        <div class="feature">
+          <h4>3 Dragon Skins</h4>
+          <p>Red, Blue, and Green dragons with unique sprites</p>
+        </div>
+        <div class="feature">
+          <h4>3 Themes</h4>
+          <p>Forest, Ice, and Lava environments</p>
+        </div>
+        <div class="feature">
+          <h4>Power-ups</h4>
+          <p>Wall-pass and fire breath effects</p>
+        </div>
+        <div class="feature">
+          <h4>Music</h4>
+          <p>Procedurally generated soundtrack</p>
+        </div>
+        <div class="feature">
+          <h4>Difficulty</h4>
+          <p>Easy, Medium, Hard, Extreme modes</p>
+        </div>
+        <div class="feature">
+          <h4>Leaderboard</h4>
+          <p>Persistent top 10 scores</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="dragon-slither-game.html" class="back-link">Back to Project Page</a>
+  </div>
+</body>
+</html>

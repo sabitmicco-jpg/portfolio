@@ -1,0 +1,362 @@
+/* ==========================================================================
+   About page (about.html)
+   Uses ONLY shared tokens from css/style.css: --bg, --surface, --surface-alt,
+   --text, --muted, --accent, --accent-soft, --border, --shadow, --radius,
+   --transition. Light theme follows the existing toggle.
+   ========================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.ab-section { padding-block: 0 2rem; }
+
+/* ── Hero ─────────────────────────────────────────────── */
+.ab-hero { padding-block: 3rem 2.5rem; }
+
+.ab-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 3rem;
+}
+
+.ab-eyebrow { align-items: center; gap: 1rem; }
+
+.ab-eyebrow::after {
+  content: '';
+  width: 90px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+.ab-hero h1 {
+  margin: 0 0 1.1rem;
+  font-size: clamp(2.3rem, 5.2vw, 4rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.ab-gold { color: var(--accent); }
+
+.ab-hero p {
+  margin: 0;
+  max-width: 50ch;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.ab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.ab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0 1.5rem;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform var(--transition), background var(--transition), border-color var(--transition), color var(--transition), box-shadow var(--transition);
+}
+
+.ab-btn-primary {
+  color: #111;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.95), rgba(227, 192, 85, 0.9));
+  border: 1px solid transparent;
+}
+
+.ab-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(212, 175, 55, 0.25);
+}
+
+.ab-btn-ext { font-size: 0.75em; }
+
+.ab-btn-outline {
+  color: var(--text);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.ab-btn-outline:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ab-social {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+}
+
+.ab-social li + li { border-left: 1px solid var(--border); padding-left: 0.25rem; }
+
+.ab-social a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--text);
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: color var(--transition), transform var(--transition);
+}
+
+.ab-social a:hover { color: var(--accent); transform: translateY(-2px); }
+
+.ab-btn:focus-visible,
+.ab-social a:focus-visible,
+.ab-interest:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Portrait with gold geometric frame */
+.ab-portrait {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 440px);
+  aspect-ratio: 433 / 520;
+  isolation: isolate;
+}
+
+.ab-frame {
+  position: absolute;
+  border-radius: 28px;
+  transform: skewX(-14deg);
+}
+
+.ab-frame-main {
+  inset: 18% 8% 0 12%;
+  border: 2px solid var(--accent);
+  background: linear-gradient(160deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.02) 60%), var(--surface);
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.22), inset 0 0 40px rgba(212, 175, 55, 0.08);
+  z-index: -1;
+}
+
+.ab-frame-back {
+  inset: 26% -2% 6% 28%;
+  background: linear-gradient(160deg, rgba(212, 175, 55, 0.28), rgba(212, 175, 55, 0.04));
+  opacity: 0.55;
+  z-index: -2;
+}
+
+.ab-portrait img {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: 0;
+  width: 88%;
+  height: 100%;
+  object-fit: contain;          /* transparent PNG, never stretched */
+  object-position: center bottom;
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45));
+  /* clip anything below the frame's bottom edge */
+  clip-path: inset(0 0 0 0 round 0 0 28px 28px);
+}
+
+/* ── Icon box (shared) ────────────────────────────────── */
+.ab-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--accent);
+  font-size: 1.4rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.ab-icon-lg { width: 76px; height: 76px; font-size: 2.1rem; border-radius: 18px; }
+
+.ab-divider {
+  align-self: stretch;
+  width: 2px;
+  min-height: 56px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, transparent, var(--accent), transparent);
+}
+
+/* ── Career Objective ─────────────────────────────────── */
+.ab-objective {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.75rem 2rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+  box-shadow: var(--shadow), 0 0 26px rgba(212, 175, 55, 0.06);
+}
+
+.ab-objective h2 { margin: 0 0 0.4rem; font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+.ab-objective p { margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.65; }
+
+/* ── Interests & Passions ─────────────────────────────── */
+.ab-panel {
+  padding: 1.75rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  box-shadow: var(--shadow);
+}
+
+.ab-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.ab-panel-head h2 { margin: 0; font-size: clamp(1.4rem, 2.6vw, 1.9rem); white-space: nowrap; }
+
+.ab-rule {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+  opacity: 0.6;
+}
+
+.ab-interests {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ab-interest {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  height: 100%;
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.025);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.ab-interest:hover,
+.ab-interest:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.55);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35), 0 0 20px rgba(212, 175, 55, 0.1);
+}
+
+.ab-interest:hover .ab-icon,
+.ab-interest:focus-visible .ab-icon {
+  transform: scale(1.08) rotate(-4deg);
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.22);
+}
+
+.ab-interest h3 { margin: 0 0 0.35rem; font-size: 1.08rem; }
+.ab-interest p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+
+/* ── Philosophy ───────────────────────────────────────── */
+.ab-philosophy {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) auto minmax(0, 1.4fr);
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 2.25rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  background:
+    radial-gradient(600px 220px at 15% 100%, rgba(212, 175, 55, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  box-shadow: var(--shadow);
+}
+
+.ab-mountain {
+  width: 100%;
+  max-width: 320px;
+  color: var(--accent);
+  filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.25));
+}
+
+.ab-flag { transform-origin: 180px 16px; animation: ab-wave 3.5s ease-in-out infinite; }
+
+@keyframes ab-wave {
+  0%, 100% { transform: skewY(0deg); }
+  50% { transform: skewY(-6deg); }
+}
+
+.ab-philosophy .eyebrow { margin-bottom: 0.6rem; }
+
+.ab-philosophy h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4.6vw, 3.4rem);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.ab-philosophy p { margin: 0; color: var(--muted); font-size: 1.1rem; line-height: 1.65; max-width: 48ch; }
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .ab-interests { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ab-hero-grid { gap: 2rem; }
+}
+
+@media (max-width: 860px) {
+  .ab-hero-grid { grid-template-columns: 1fr; }
+  .ab-portrait { width: min(80%, 360px); order: -1; }
+  .ab-philosophy { grid-template-columns: 1fr; text-align: left; gap: 1.25rem; }
+  .ab-philosophy .ab-divider { display: none; }
+  .ab-mountain { max-width: 240px; }
+}
+
+@media (max-width: 600px) {
+  .ab-hero { padding-top: 2rem; }
+  .ab-actions { flex-direction: column; }
+  .ab-btn { width: 100%; }
+  .ab-objective { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.4rem; }
+  .ab-objective .ab-divider { width: 56px; height: 2px; min-height: 0; background: linear-gradient(90deg, var(--accent), transparent); }
+  .ab-panel { padding: 1.2rem; }
+  .ab-panel-head h2 { white-space: normal; }
+  .ab-rule { display: none; }
+  .ab-interests { grid-template-columns: 1fr; }
+  .ab-philosophy { padding: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ab-flag { animation: none; }
+  .ab-btn, .ab-interest, .ab-icon, .ab-social a { transition: none; }
+}
+
+/* ── Light theme (existing toggle) ────────────────────── */
+body.light-theme .ab-objective,
+body.light-theme .ab-panel,
+body.light-theme .ab-philosophy,
+body.light-theme .ab-interest { background: var(--surface); }
+body.light-theme .ab-portrait img { filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.18)); }

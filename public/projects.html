@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Zeus Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/projects-luxe.css?v=2" />
+</head>
+
+<body class="projects-luxe">
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container topbar-grid">
+      <a href="index.html" class="brand">ZEUS<span>PORTFOLIO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="certificates.html" class="nav-link">Certificates</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="action-group">
+        <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-header projects-hero fade-up">
+      <div class="container projects-hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-rule">Project archive</span>
+          <h1>Year-based <span class="text-gold">Project Collections</span></h1>
+          <p>Select a year to explore themed projects.</p>
+        </div>
+        <svg class="hero-illustration" viewBox="0 0 360 200" fill="none" role="img"
+          aria-label="Line drawing of a laptop showing code, beside books and a plant">
+          <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- books -->
+            <rect x="18" y="150" width="92" height="16" rx="8" />
+            <rect x="30" y="132" width="80" height="16" rx="8" />
+            <path d="M40 140h48M28 158h60" opacity="0.55" />
+            <!-- laptop -->
+            <path d="M128 52h150a8 8 0 0 1 8 8v92H120V60a8 8 0 0 1 8-8z" />
+            <path d="M104 152h208l-10 14H114z" />
+            <path d="M188 159h40" opacity="0.6" />
+            <!-- code glyph -->
+            <path d="M178 88l-18 16 18 16M238 88l18 16-18 16M216 82l-16 44" class="hero-code" />
+            <!-- plant -->
+            <path d="M318 166h28l-4-30h-20z" />
+            <path d="M332 136v-26" />
+            <path d="M332 122c-12-2-20-12-20-24 12 2 20 12 20 24zM332 112c10-2 18-12 18-24-10 2-18 12-18 24z" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section year-section fade-up delay-3">
+      <div class="container">
+        <h2 class="section-title-bar">Browse by Year</h2>
+        <div class="year-grid" data-year-grid>
+          <!-- Rendered from js/projects-data.js. Static fallback links if JS is off: -->
+          <a href="second-year.html" class="year-card"><h3>Second Year</h3></a>
+          <a href="third-year.html" class="year-card"><h3>Third Year</h3></a>
+          <a href="fourth-year.html" class="year-card"><h3>Fourth Year</h3></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&copy; 2026 Zeus. All rights reserved.</span>
+      <div class="social-links"><a href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i
+            class="fa-brands fa-facebook-f"></i></a><a href="https://github.com/sabitmicco-jpg" target="_blank"
+          rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="mailto:sabit.micco@gmail.com" aria-label="Email"><i
+            class="fa-solid fa-envelope"></i></a></div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="js/utils.js"></script>
+  <script src="js/projects-data.js?v=2"></script>
+  <script src="js/projects-render.js?v=2"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+
+</html>

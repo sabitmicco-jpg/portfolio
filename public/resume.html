@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Professional resume of Zeus Michael H. Sabit — IT student, web developer, and systems builder.">
+  <title>Resume | Zeus Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/resume-viewer.css" />
+</head>
+
+<body>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container topbar-grid">
+      <a href="index.html" class="brand">ZEUS<span>PORTFOLIO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="resume.html" class="nav-link active">Resume</a>
+        <a href="certificates.html" class="nav-link">Certificates</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="action-group">
+        <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section rv-hero">
+      <span class="rv-shape rv-shape-1" aria-hidden="true"></span>
+      <span class="rv-shape rv-shape-2" aria-hidden="true"></span>
+      <div class="container rv-hero-grid">
+        <div class="rv-hero-text">
+          <span class="eyebrow rv-eyebrow">Professional Documents</span>
+          <h1>My <span class="rv-gold">Resume</span></h1>
+          <p>Preview and download my resume.</p>
+          <span class="rv-underline" aria-hidden="true"></span>
+        </div>
+        <svg class="rv-hero-art" viewBox="0 0 260 200" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="120" y="44" width="92" height="124" rx="10" transform="rotate(14 166 106)" opacity=".7" />
+            <circle cx="160" cy="80" r="9" transform="rotate(14 166 106)" opacity=".7" />
+            <path d="M178 78h22M150 104h50M150 120h50M150 136h36" transform="rotate(14 166 106)" opacity=".7" />
+            <rect x="52" y="22" width="100" height="134" rx="10" transform="rotate(-8 102 89)" class="rv-art-front" />
+            <path d="M74 52h56M74 72h56M74 92h56M74 112h40" transform="rotate(-8 102 89)" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section rv-section">
+      <div class="container">
+        <div class="rv-viewer" id="rvViewer">
+          <div class="rv-head">
+            <h2 class="rv-title"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Document Preview</h2>
+
+            <div class="rv-switch" style="visibility:hidden" role="tablist" aria-label="Choose document">
+              <span class="rv-switch-pill" aria-hidden="true"></span>
+              <button type="button" role="tab" class="rv-tab" id="rvTabResume" data-doc="resume" aria-selected="true" aria-controls="rvStage">
+                <i class="fa-regular fa-file-lines" aria-hidden="true"></i> Resume
+              </button>
+            </div>
+
+            <div class="rv-pager" aria-label="Page navigation">
+              <button type="button" class="rv-icon-btn" id="rvPrev" aria-label="Previous page" disabled><i class="fa-solid fa-chevron-left"></i></button>
+              <span class="rv-page" id="rvPage" aria-live="polite">Page 1 of 1</span>
+              <button type="button" class="rv-icon-btn" id="rvNext" aria-label="Next page" disabled><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+
+          <div class="rv-body">
+            <button type="button" class="rv-side rv-side-prev" data-step="-1" aria-label="Previous page" disabled><i class="fa-solid fa-chevron-left"></i></button>
+
+            <div class="rv-stage" id="rvStage" role="tabpanel" aria-labelledby="rvTabResume" tabindex="0">
+              <div class="rv-doc" id="rvDoc"></div>
+              <div class="rv-state" id="rvLoading" hidden>
+                <span class="rv-spinner" aria-hidden="true"></span>
+                <p>Loading document…</p>
+              </div>
+              <div class="rv-state" id="rvError" role="alert" hidden>
+                <i class="fa-regular fa-file-excel" aria-hidden="true"></i>
+                <p id="rvErrorMsg">This document could not be loaded.</p>
+                <a href="images/zeus-resume.pdf" target="_blank" rel="noopener" class="btn btn-primary" id="rvErrorLink">Open the PDF directly</a>
+              </div>
+            </div>
+
+            <button type="button" class="rv-side rv-side-next" data-step="1" aria-label="Next page" disabled><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+
+          <div class="rv-toolbar" role="toolbar" aria-label="Document controls">
+            <div class="rv-zoom">
+              <button type="button" class="rv-icon-btn" id="rvZoomOut" aria-label="Zoom out"><i class="fa-solid fa-minus"></i></button>
+              <button type="button" class="rv-zoom-val" id="rvZoomVal" title="Reset to 100%" aria-label="Zoom 100%, click to reset">100%</button>
+              <button type="button" class="rv-icon-btn" id="rvZoomIn" aria-label="Zoom in"><i class="fa-solid fa-plus"></i></button>
+            </div>
+            <div class="rv-tools-right">
+              <a class="rv-dl-btn" id="rvDownload" href="images/zeus-resume.pdf" download="Zeus_Michael_Resume.pdf" aria-label="Download Resume (Zeus_Michael_Resume.pdf)">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> <span>Download Resume</span>
+              </a>
+              <button type="button" class="rv-icon-btn" id="rvFull" aria-label="Enter fullscreen"><i class="fa-solid fa-expand"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&copy; 2026 Zeus. All rights reserved.</span>
+      <div class="social-links"><a href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer"><i
+            class="fa-brands fa-facebook-f"></i></a><a href="https://github.com/sabitmicco-jpg" target="_blank"
+          rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a><a href="mailto:sabit.micco@gmail.com"><i
+            class="fa-solid fa-envelope"></i></a></div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="js/utils.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="js/resume-viewer.js"></script>
+</body>
+
+</html>

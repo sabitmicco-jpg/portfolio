@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="16" fill="#f0f7e6"/>
+  <ellipse cx="80" cy="90" rx="25" ry="35" fill="#8B4513" transform="rotate(-20 80 90)"/>
+  <ellipse cx="120" cy="90" rx="25" ry="35" fill="#A0522D" transform="rotate(20 120 90)"/>
+  <ellipse cx="100" cy="120" rx="22" ry="30" fill="#8B4513"/>
+  <path d="M85 70 Q100 50 115 70" stroke="#2d5016" stroke-width="3" fill="none"/>
+  <path d="M100 55 L100 35" stroke="#2d5016" stroke-width="2"/>
+  <path d="M90 42 Q100 30 110 42" fill="#4a7c23"/>
+  <text x="100" y="180" text-anchor="middle" fill="#2d5016" font-size="14" font-family="Arial" font-weight="bold">Organic Seeds</text>
+</svg>

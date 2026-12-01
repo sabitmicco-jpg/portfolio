@@ -1,0 +1,173 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* General Styling */
+body {
+    background: linear-gradient(135deg, #E6F4EA, #A7D397); /* Soft green gradient */
+    color: #1B4332;  /* Deep green for text */
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Container */
+.container {
+    padding: 50px 20px;
+}
+
+/* Header */
+header h1 {
+    font-size: 2.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: #1B4332;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+}
+.product-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.product-img {
+    width: 70%;
+    max-width: 150px; 
+    border-radius: 1px;
+    margin-bottom: 1px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.gallery img {
+    width: 150px; 
+    height: 150px; 
+    object-fit: cover; 
+    border-radius: 8px;
+    border: 2px solid #4CAF50;
+}
+
+.reviews {
+    background-color: #E8F5E9; 
+    padding: 10px;
+    border: 2px solid #4CAF50; 
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.reviews h3 {
+    color: #2E7D32;
+}
+
+.reviews p {
+    margin: 2px 0;
+    font-weight: bold;
+    color: #388E3C; 
+}
+
+/* Search Bar */
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.search-container input {
+    width: 300px;
+    height: 40px;
+    border: 2px solid #1B4332;
+    border-radius: 20px;
+    padding: 0 15px;
+    background: #ffffff;
+}
+
+.search-container button {
+    background: #1B4332;  /* Deep green for a rich feel */
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.search-container button:hover {
+    background: #40916c;  /* Softer green for hover */
+}
+
+/* Categories Section */
+.related {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #2D6A4F;
+    margin: 30px 0 15px;
+}
+
+/* Cards Layout */
+.cards-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.card img {
+    width: 70px; /* Uniform image size */
+    height: 70px; 
+    object-fit: cover; /* Ensures images retain their aspect ratio */
+    border-radius: 8px; /* Slight rounding for a softer look */
+    border: 2px solid #4CAF50; /* Matches the theme */
+}
+
+.card {
+    background: #52B788; /* Bright, lively green */
+    color: #ffffff;
+    width: 80%;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.card img {
+    width: 50px;
+    height: 50px;
+}
+
+.card h3 {
+    margin: 0;
+    text-align: left;
+    flex-grow: 1;
+}
+
+.card:hover {
+    background: #2D6A4F;  /* Darker green for hover */
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #1B4332;
+    padding: 10px 0;
+    color: #ffffff;
+    margin-top: 80px;
+}
+
+footer .copyright h3 {
+    margin: 0;
+    font-size: 0.8em;
+}

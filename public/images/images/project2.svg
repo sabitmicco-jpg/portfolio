@@ -1,0 +1,14 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="42" fill="#130b10"/>
+  <rect x="100" y="112" width="1000" height="576" rx="32" fill="#1f2937" stroke="#ffb300" stroke-width="4"/>
+  <rect x="150" y="180" width="900" height="120" rx="24" fill="#111827"/>
+  <rect x="180" y="220" width="230" height="14" rx="7" fill="#ffc107"/>
+  <rect x="436" y="220" width="160" height="14" rx="7" fill="#d1d5db"/>
+  <rect x="180" y="330" width="300" height="250" rx="24" fill="#0f172a"/>
+  <rect x="520" y="330" width="500" height="250" rx="24" fill="#0f172a"/>
+  <rect x="560" y="382" width="280" height="16" rx="8" fill="#ffc107"/>
+  <rect x="560" y="420" width="220" height="16" rx="8" fill="#d1d5db"/>
+  <rect x="560" y="458" width="240" height="16" rx="8" fill="#d1d5db"/>
+  <circle cx="900" cy="450" r="88" fill="#ffc107" opacity="0.24"/>
+  <text x="600" y="712" text-anchor="middle" font-family="Poppins, Arial" font-size="42" font-weight="700" fill="#ffffff">Healthcare UI</text>
+</svg>

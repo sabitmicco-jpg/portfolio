@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dragon Slither Game | Premium Dev Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+<body>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container topbar-grid">
+      <a href="index.html" class="brand">AURELIA<span>DEV</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="certificates.html" class="nav-link">Certificates</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="action-group">
+        <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-header fade-up">
+      <div class="container page-header-grid">
+        <div>
+          <span class="eyebrow">Third Year Project</span>
+          <h1>Dragon Slither Game</h1>
+          <p>A Python/Pygame snake-style game with dragon skins, multiple themes, power-ups, and procedurally generated music.</p>
+        </div>
+        <div>
+          <a href="third-year.html" class="btn btn-primary">Back</a>
+          <a href="play.html" class="btn btn-primary">Game Info</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-detail fade-up delay-1">
+      <div class="container detail-grid">
+        <div class="detail-panel card">
+          <h2>Overview</h2>
+          <p>Dragon Slither is a full-featured snake game built with Python and Pygame. Players control a dragon through themed environments, collecting food, avoiding obstacles, and using power-ups to survive longer and score higher.</p>
+          <h3>Key Features</h3>
+          <ul>
+            <li>Three selectable dragon skins (Red, Blue, Green) with unique sprites</li>
+            <li>Three themed levels: Forest, Ice, and Lava with distinct visuals</li>
+            <li>Power-up system with wall-pass and fire breath visual effects</li>
+            <li>Procedurally generated background music and sound effects</li>
+            <li>Animated death sequence with particle explosions</li>
+            <li>Dynamic difficulty settings (Easy, Medium, Hard, Extreme)</li>
+            <li>Persistent leaderboard with top 10 scores</li>
+            <li>Resizable window with full-screen support</li>
+          </ul>
+        </div>
+        <div class="detail-panel card">
+          <h2>Project Details</h2>
+          <p><strong>Subject:</strong> Interactive Multimedia</p>
+          <p><strong>Technology:</strong> Python, Pygame</p>
+          <p><strong>Date:</strong> July 2026</p>
+          <h3>How to Run</h3>
+          <ol>
+            <li>Install Python 3.11+</li>
+            <li>Install Pygame: <code>pip install pygame</code></li>
+            <li>Run: <code>python dragon.py</code></li>
+          </ol>
+          <h3>Links</h3>
+          <div class="project-actions">
+            <a href="play.html" class="btn btn-primary">Game Info</a>
+          </div>
+        </div>
+      </div>
+      <div class="container project-gallery">
+        <div class="gallery-card">Game menu with animated dragon convoy</div>
+        <div class="gallery-card">In-game power-up with fire breath effects</div>
+      </div>
+      <div class="container detail-grid">
+        <div class="detail-panel card">
+          <h2>Challenges</h2>
+          <p>Implementing smooth fire-breath particle effects required careful optimization of per-frame rendering. Generating music procedurally while keeping file sizes small and playback seamless was another key hurdle.</p>
+          <h2>Lessons Learned</h2>
+          <p>Particle systems and procedural audio generation taught valuable lessons in real-time performance optimization and creative coding with Python.</p>
+        </div>
+        <div class="detail-panel card">
+          <h2>Future Improvements</h2>
+          <ul>
+            <li>Additional dragon skins and themed environments</li>
+            <li>Multiplayer mode with shared screen</li>
+            <li>Touch controls for mobile play via Kivy</li>
+            <li>Online leaderboard with account system</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+      <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&amp;copy; 2026 Zeus. All rights reserved.</span>
+      <div class="social-links"><a href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a><a href="https://github.com/sabitmicco-jpg" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a><a href="mailto:sabit.micco@gmail.com"><i class="fa-solid fa-envelope"></i></a></div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="js/utils.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

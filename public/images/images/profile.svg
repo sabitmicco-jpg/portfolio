@@ -1,0 +1,24 @@
+<svg width="800" height="900" viewBox="0 0 800 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="100%" stop-color="#ffc107"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" rx="60" fill="url(#g)"/>
+  <circle cx="620" cy="180" r="140" fill="#ffc107" opacity="0.16"/>
+  <circle cx="220" cy="760" r="170" fill="#ffd54f" opacity="0.10"/>
+  <rect x="180" y="220" width="440" height="500" rx="40" fill="#111827" stroke="#ffc107" stroke-width="4"/>
+  <circle cx="400" cy="360" r="120" fill="#f4c79d"/>
+  <path d="M276 520c16-114 134-153 250-112 42 15 78 44 96 86-19 74-78 123-160 146-62 18-142 15-186-24-22-19-34-50-0-96Z" fill="url(#gold)"/>
+  <path d="M290 340c0-76 58-138 132-138 73 0 132 62 132 138 0 47-24 90-62 113-37 23-85 23-122 0-38-23-80-66-80-113Z" fill="#1f2937"/>
+  <circle cx="340" cy="360" r="12" fill="#111827"/>
+  <circle cx="462" cy="360" r="12" fill="#111827"/>
+  <path d="M352 420c16 16 78 18 96 0" stroke="#8d4c0d" stroke-width="7" stroke-linecap="round"/>
+  <rect x="266" y="638" width="268" height="38" rx="19" fill="#ffc107" opacity="0.8"/>
+  <text x="400" y="822" text-anchor="middle" font-family="Poppins, Arial" font-size="48" font-weight="700" fill="#ffffff">LAIRA</text>
+</svg>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Zeus Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+  <div class="page-transition"></div>
+  <header class="topbar">
+    <div class="container topbar-grid">
+      <a href="index.html" class="brand">ZEUS<span>PORTFOLIO</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="certificates.html" class="nav-link">Certificates</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <div class="action-group">
+        <button class="theme-toggle" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-header fade-up">
+      <div class="container page-header-grid">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h1>Get in touch for new projects and collaborations.</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-grid fade-up delay-1">
+      <div class="contact-card card">
+        <h2>Contact form</h2>
+        <form id="contactForm" action="https://formspree.io/f/mojgarga" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <label>Name<input type="text" name="name" id="name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="email" id="email" placeholder="Your email" required></label>
+          <label>Message<textarea name="message" id="message" rows="5" placeholder="Your message"
+              required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" class="form-status"></p>
+        </form>
+      </div>
+      <div class="contact-card card contact-info">
+        <h2>Contact details</h2>
+        <div class="info-list">
+          <p><strong>Email:</strong> <a href="mailto:sabit.micco@gmail.com">sabit.micco@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+639072080398">+63 9072080398</a></p>
+          <p><strong>Location:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Manila+Philippines"
+              target="_blank" rel="noopener noreferrer">Cabanglasan, Bukidnon</a></p>
+        </div>
+
+        <div class="social-links">
+          <a class="social-btn" href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer"><i
+              class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+          <a class="social-btn" href="https://github.com/sabitmicco-jpg" target="_blank" rel="noopener noreferrer"><i
+              class="fa-brands fa-github"></i><span>GitHub</span></a>
+          <a class="social-btn" href="https://www.instagram.com/__xoxozeus?igsh=aWp6ZWthcmdid2V0" target="_blank"
+            rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+          <a class="social-btn" href="https://www.tiktok.com/@_raikouuu_?_r=1&_t=ZS-97sX79r9EVc" target="_blank"
+            rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5357427099925!2d121.02971731502664!3d14.621973189772455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c8bb45f5dfb9%3A0xceb0f0e5a5ce7752!2sMetro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-grid">
+      <span>&amp;copy; 2026 Zeus. All rights reserved.</span>
+      <div class="social-links"><a href="https://web.facebook.com/Raicouuu" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a><a href="https://github.com/sabitmicco-jpg" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a><a href="mailto:sabit.micco@gmail.com"><i class="fa-solid fa-envelope"></i></a></div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+  <script src="js/utils.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

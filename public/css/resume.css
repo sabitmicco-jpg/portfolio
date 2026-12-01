@@ -1,0 +1,240 @@
+main {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 120px);
+}
+
+.page-header {
+  padding: 2rem 0 1rem;
+  flex-shrink: 0;
+}
+
+.page-header h1 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.resume-preview-section {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+}
+
+.resume-preview-wrap {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  width: 100%;
+}
+
+.resume-preview-card {
+  width: min(760px, 100%);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  border-radius: 24px;
+  padding: 1rem;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.resume-preview-card img {
+  width: 100%;
+  max-height: calc(100vh - 260px);
+  object-fit: contain;
+  border-radius: 16px;
+  display: block;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.resume-preview-card:hover {
+  transform: translateY(-4px);
+  transition: transform var(--transition);
+}
+
+.site-footer {
+  padding: 1.5rem 0;
+  flex-shrink: 0;
+}
+
+/* ── Lightbox ─────────────────────────────────────────────── */
+.resume-lightbox {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(14px);
+  z-index: 1000;
+  padding: 1.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease;
+}
+
+.resume-lightbox.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.resume-lightbox .lightbox-panel {
+  position: relative;
+  width: min(1100px, 100%);
+  max-width: 90vw;
+  max-height: 90vh;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  transform: scale(0.95);
+  transition: transform 250ms ease, opacity 250ms ease;
+}
+
+.resume-lightbox.active .lightbox-panel {
+  transform: scale(1);
+}
+
+.resume-lightbox .lightbox-panel img {
+  width: 100%;
+  max-width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 0;
+  display: block;
+  user-select: none;
+  cursor: grab;
+  z-index: 1;
+}
+
+.resume-lightbox .lightbox-panel img:active {
+  cursor: grabbing;
+}
+
+.resume-lightbox .close-lightbox {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 200ms ease;
+}
+
+.resume-lightbox .close-lightbox:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* ── Print ────────────────────────────────────────────────── */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .resume-preview-card,
+  .resume-preview-card img {
+    visibility: visible;
+  }
+
+  .resume-preview-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+  }
+
+  .resume-preview-card img {
+    max-height: none;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .resume-preview-card {
+    padding: 0.75rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .page-header-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-preview-card {
+    width: 100%;
+  }
+
+  .resume-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .resume-preview-card img {
+    max-height: calc(100vh - 300px);
+  }
+}
+
+/* ── Embedded PDF resume ──────────────────────────────────── */
+.resume-pdf {
+  display: block;
+  width: 100%;
+  aspect-ratio: 210 / 297; /* A4 portrait */
+  min-height: 420px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.resume-pdf-fallback {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 1rem;
+  height: 100%;
+  min-height: 320px;
+  padding: 2rem;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 16px;
+}
+
+.resume-pdf-fallback i { font-size: 3rem; color: var(--accent); }
+.resume-pdf-fallback p { margin: 0; }
+
+@media (max-width: 600px) {
+  .resume-pdf { max-height: none; min-height: 0; }
+  .resume-actions { width: 100%; }
+  .resume-actions .btn { flex: 1 1 100%; }
+}
+
+.resume-actions .btn { gap: 0.55rem; }
+.resume-preview-section { padding-bottom: 3rem; }
+.resume-preview-section { grid-template-columns: minmax(0, 1fr); justify-content: stretch; }

@@ -1,0 +1,15 @@
+.env
+.env.*
+*.psd
+*.sql
+*.sqlite
+Thumbs.db
+desktop.ini
+# Unlinked documents and images: not published
+public/agroweb/*.pdf
+public/documents/*.docx
+public/images/Screenshot*.png
+# Private CV: not published
+public/CVjpg.jpg
+public/images/cv/
+public/js/cv.js

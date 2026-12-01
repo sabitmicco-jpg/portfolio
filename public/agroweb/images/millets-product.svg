@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="16" fill="#f5f5dc"/>
+  <circle cx="70" cy="80" r="18" fill="#D2691E"/>
+  <circle cx="100" cy="70" r="18" fill="#CD853F"/>
+  <circle cx="130" cy="80" r="18" fill="#D2691E"/>
+  <circle cx="85" cy="105" r="18" fill="#CD853F"/>
+  <circle cx="115" cy="105" r="18" fill="#D2691E"/>
+  <circle cx="100" cy="130" r="18" fill="#CD853F"/>
+  <circle cx="70" cy="80" r="6" fill="#8B4513"/>
+  <circle cx="100" cy="70" r="6" fill="#8B4513"/>
+  <circle cx="130" cy="80" r="6" fill="#8B4513"/>
+  <circle cx="85" cy="105" r="6" fill="#8B4513"/>
+  <circle cx="115" cy="105" r="6" fill="#8B4513"/>
+  <circle cx="100" cy="130" r="6" fill="#8B4513"/>
+  <text x="100" y="170" text-anchor="middle" fill="#8B4513" font-size="14" font-family="Arial" font-weight="bold">Organic Millets</text>
+</svg>

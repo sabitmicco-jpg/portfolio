@@ -1,0 +1,573 @@
+/* ==========================================================================
+   Certificates & Achievements (certificates.html)
+   Uses ONLY the shared Zeus Portfolio tokens from css/style.css:
+   --bg, --surface, --surface-alt, --text, --muted, --accent, --accent-soft,
+   --border, --shadow, --radius, --transition. Light theme follows automatically.
+   ========================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Hero ─────────────────────────────────────────────── */
+.ach-hero { padding-bottom: 1.5rem; }
+
+.ach-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.7fr);
+  align-items: center;
+  gap: 2rem;
+}
+
+.ach-eyebrow {
+  align-items: center;
+  gap: 1rem;
+}
+
+.ach-eyebrow::after {
+  content: '';
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+.ach-hero h1 {
+  font-size: clamp(2.2rem, 5.2vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+}
+
+.ach-amp { color: var(--accent); }
+
+.ach-hero p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 62ch;
+  margin: 0;
+}
+
+.ach-hero-art {
+  width: 100%;
+  max-width: 300px;
+  justify-self: end;
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+.ach-hero-art .ach-art-strong { stroke: var(--accent-soft); stroke-width: 2.6; }
+
+/* ── Category cards ───────────────────────────────────── */
+.ach-cats-section { padding-block: 0.5rem 1.5rem; }
+
+.ach-cats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ach-cat {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 1.3rem;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition), border-color var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+.ach-cat:hover {
+  transform: translateY(-3px);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.ach-cat.active {
+  border-color: var(--accent);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.1), rgba(212, 175, 55, 0.03));
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3), inset 0 0 0 1px rgba(212, 175, 55, 0.25);
+}
+
+.ach-cat:focus-visible,
+.ach-btn:focus-visible,
+.ach-thumb:focus-visible,
+.ach-field:focus-within,
+.ach-modal-close:focus-visible,
+.ach-modal-media:focus-visible,
+.ach-zoom-tools button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.ach-cat-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  font-size: 1.45rem;
+  color: var(--accent);
+  background: rgba(212, 175, 55, 0.1);
+}
+
+.ach-cat-body { display: grid; gap: 0.35rem; min-width: 0; }
+
+/* title on top, count below: same layout on every card, whatever the label length */
+.ach-cat-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.ach-cat-title { font-weight: 700; font-size: 1.1rem; }
+
+.ach-cat-desc {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.ach-count {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ── Gallery panel ────────────────────────────────────── */
+.ach-gallery-section { padding-top: 0; }
+
+.ach-panel {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+
+.ach-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.ach-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+}
+
+.ach-panel-title > i { color: var(--accent); font-size: 0.9em; }
+.ach-panel-title .ach-count { font-size: 0.8rem; }
+
+.ach-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ach-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  padding: 0 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+}
+
+.ach-field > i:first-child { color: var(--accent); }
+
+.ach-field select,
+.ach-field input {
+  appearance: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  min-height: 44px;
+}
+
+.ach-field select {
+  padding-right: 1.5rem;
+  cursor: pointer;
+  min-width: 110px;
+}
+
+.ach-field select option { background: var(--surface); color: var(--text); }
+
+.ach-field-caret {
+  position: absolute;
+  right: 0.9rem;
+  font-size: 0.75rem;
+  pointer-events: none;
+}
+
+.ach-field-search { min-width: 240px; }
+.ach-field-search input { width: 100%; }
+.ach-field input::placeholder { color: var(--muted); opacity: 0.8; }
+
+.ach-result {
+  margin: 0;
+  padding: 0 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.ach-result:not(:empty) { padding-top: 1rem; }
+
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+/* ── Achievement card ─────────────────────────────────── */
+.ach-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 1rem 1.25rem;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.ach-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.ach-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: var(--surface-alt);
+  cursor: zoom-in;
+}
+
+.ach-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  transition: transform 0.4s ease, opacity 0.5s ease;
+}
+
+.ach-card:hover .ach-thumb img { transform: scale(1.03); }
+
+.ach-badge {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #111;
+  background: var(--accent);
+}
+
+.ach-badge-static { position: static; width: fit-content; }
+
+.ach-card-body {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0 0.25rem;
+  flex: 1;
+}
+
+.ach-card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.ach-meta {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  align-items: start;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.ach-meta i { color: var(--accent); margin-top: 0.15rem; }
+
+.ach-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  padding: 0 0.25rem;
+}
+
+/* ── Buttons ──────────────────────────────────────────── */
+.ach-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform var(--transition), background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.ach-btn-primary {
+  border: 1px solid transparent;
+  color: #111;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.95), rgba(227, 192, 85, 0.9));
+}
+
+.ach-btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+.ach-btn-outline {
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.ach-btn-outline:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ach-empty {
+  grid-column: 1 / -1;
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.ach-empty i { font-size: 2rem; color: var(--accent); }
+.ach-empty p { margin: 0; }
+
+/* ── Details modal ────────────────────────────────────── */
+.ach-modal,
+.ach-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(4, 4, 4, 0.88);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.ach-modal.open,
+.ach-zoom.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ach-zoom { z-index: 110; }
+
+.ach-modal-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 1.75rem;
+  width: min(1040px, 100%);
+  max-height: calc(100vh - 3rem);
+  overflow: auto;
+  padding: 1.75rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transform: translateY(12px) scale(0.98);
+  transition: transform 0.3s ease;
+}
+
+.ach-modal.open .ach-modal-panel { transform: none; }
+
+.ach-modal-close {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.ach-modal-close:hover { color: var(--accent); border-color: var(--accent); }
+
+.ach-modal-media {
+  display: block;
+  padding: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: #fff;
+  cursor: zoom-in;
+  align-self: start;
+}
+
+.ach-modal-media img {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain;
+  opacity: 1;
+}
+
+.ach-modal-info {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.ach-modal-info h2 {
+  margin: 0;
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  line-height: 1.25;
+  padding-right: 2.5rem;
+}
+
+.ach-modal-meta { display: grid; gap: 0.75rem; margin: 0; }
+.ach-modal-meta div { display: grid; gap: 0.2rem; }
+.ach-modal-meta dt { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em; }
+.ach-modal-meta dt i { color: var(--accent); margin-right: 0.3rem; }
+.ach-modal-meta dd { margin: 0; color: var(--text); }
+
+#achModalDesc { margin: 0; color: var(--muted); line-height: 1.7; }
+
+.ach-modal-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.5rem; }
+
+/* ── Zoom viewer ──────────────────────────────────────── */
+.ach-zoom { padding-top: 4.5rem; }
+
+.ach-zoom img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+  cursor: grab;
+  transition: transform 0.2s ease;
+  opacity: 1;
+}
+
+.ach-zoom-tools {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 1rem);
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ach-zoom-tools button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.ach-zoom-tools button:hover { color: var(--accent); border-color: var(--accent); }
+
+/* ── Responsive ───────────────────────────────────────── */
+@media (max-width: 900px) {
+  .ach-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .ach-hero-grid { grid-template-columns: 1fr; }
+  .ach-hero-art { justify-self: start; max-width: 220px; order: -1; }
+  .ach-modal-panel { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .ach-cats { grid-template-columns: 1fr; }
+  .ach-panel-head { padding: 1rem; }
+  .ach-filters { width: 100%; }
+  .ach-field { flex: 1 1 100%; }
+  .ach-field-search { min-width: 0; }
+  .ach-grid { padding: 1rem; gap: 1rem; }
+  .ach-modal { padding: 0.75rem; }
+  .ach-modal-panel { padding: 1.1rem; max-height: calc(100vh - 1.5rem); }
+  .ach-zoom-tools { left: 0.5rem; right: 0.5rem; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ach-cat, .ach-card, .ach-btn, .ach-thumb img, .ach-modal, .ach-modal-panel, .ach-zoom, .ach-zoom img { transition: none; }
+}
+
+/* ── Light theme (existing toggle) ────────────────────── */
+body.light-theme .ach-cat,
+body.light-theme .ach-panel,
+body.light-theme .ach-field,
+body.light-theme .ach-btn-outline { background: var(--surface); }
+body.light-theme .ach-panel-head { background: var(--surface-alt); }
+body.light-theme .ach-card { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); }
+body.light-theme .ach-cat.active { background: rgba(161, 124, 45, 0.08); }
