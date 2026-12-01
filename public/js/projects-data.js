@@ -102,7 +102,7 @@
       tech: ['Python'],
       date: 'School Year 2025-2026',
       detailUrl: 'dragon-slither-game.html',
-      links: [{ label: 'View Details', href: 'dragon-slither-game.html', style: 'outline' }],
+      links: [{ label: 'Play Game', href: 'games/dragon/', style: 'primary' }],
     },
     {
       id: 'shortfilm-movie',
