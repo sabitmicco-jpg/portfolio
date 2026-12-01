@@ -1,5 +1,5 @@
 /**
- * Resume & CV document viewer (resume.html).
+ * Curriculum Vitae viewer (resume.html).
  *
  * One viewer, two documents. The resume PDF is rendered page by page with
  * PDF.js (loaded from cdnjs in resume.html); the CV is the original JPG.
@@ -9,7 +9,7 @@
   'use strict';
 
   const DOCS = {
-    resume: { type: 'pdf', src: 'images/zeus-resume.pdf', file: 'Zeus_Michael_Resume.pdf', label: 'Resume' },
+    resume: { type: 'pdf', src: 'images/zeus-curriculum-vitae.pdf', file: 'Zeus_Michael_Curriculum_Vitae.pdf', label: 'Curriculum Vitae' },
   };
   const ZOOM_MIN = 0.5, ZOOM_MAX = 3, ZOOM_STEP = 0.25;
 
@@ -135,7 +135,7 @@
       canvas.style.height = Math.floor(vp.height / dpr) + 'px';
       canvas.dataset.page = n;
       canvas.setAttribute('role', 'img');
-      canvas.setAttribute('aria-label', `Resume page ${n} of ${pdf.numPages}`);
+      canvas.setAttribute('aria-label', `Curriculum Vitae page ${n} of ${pdf.numPages}`);
       await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
       if (token !== state.token) return;
       frag.appendChild(canvas);
@@ -196,7 +196,7 @@
       if (token !== state.token) return;
       state.pages = 1; state.page = 1; updatePager();
       if (DOCS[state.doc].type === 'pdf') {
-        setError('The resume PDF could not be displayed in the viewer. You can still open it directly.', DOCS.resume.src);
+        setError('The Curriculum Vitae PDF could not be displayed in the viewer. You can still open it directly.', DOCS.resume.src);
       } else {
         setError('The CV image could not be loaded. Please try again later.', null);
       }

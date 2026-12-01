@@ -13,3 +13,6 @@ public/images/Screenshot*.png
 public/CVjpg.jpg
 public/images/cv/
 public/js/cv.js
+
+# Replaced resume: not published
+public/images/zeus-resume.pdf
