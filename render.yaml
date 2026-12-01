@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: zeus-portfolio
+    name: zeus-sabit-portfolio
     runtime: static
     buildCommand: echo "No build step"
     staticPublishPath: ./public
