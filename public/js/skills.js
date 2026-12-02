@@ -104,6 +104,16 @@
       groups: [
         { name: 'Communication', skills: [
           { name: 'Communication & Active Listening', icon: 'fa-solid fa-comments', desc: 'Effective verbal and written communication for team collaboration.' },
+          { name: 'Teamwork', icon: 'fa-solid fa-people-group', desc: 'Works well with others and adapts to new environments and teams.' },
+        ] },
+        { name: 'Leadership', skills: [
+          { name: 'Leadership', icon: 'fa-solid fa-flag', desc: 'Student Council officer of the IT Enthusiast Organization: Representative (2024) and Vice President External (2025).' },
+        ] },
+        { name: 'Work Habits', skills: [
+          { name: 'Adaptability & Quick Learning', icon: 'fa-solid fa-bolt', desc: 'Learns new technologies quickly and takes on new tasks.' },
+          { name: 'Time Management & Organization', icon: 'fa-solid fa-clock', desc: 'Plans work to finish assigned tasks on time.' },
+          { name: 'Composure Under Pressure', icon: 'fa-solid fa-scale-balanced', desc: 'Stays patient and calm when work is demanding.' },
+          { name: 'Responsibility & Dependability', icon: 'fa-solid fa-circle-check', desc: 'Follows instructions carefully and completes tasks given.' },
         ] },
       ],
     },
